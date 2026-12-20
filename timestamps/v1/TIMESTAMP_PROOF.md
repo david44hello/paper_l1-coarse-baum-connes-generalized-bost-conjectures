@@ -6,28 +6,26 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 
 ## Timestamp Status at a Glance
 - **Certified Artifact / Version:** `paper_l1-coarse-baum-connes-generalized-bost-conjectures (v1)`
-- **Proof Package Generated:** `2026-12-20 08:43:49 UTC`
-- **Manifest (`SHA256SUMS.txt`) SHA-256:** `3fefd3e600c50d92e8027f2567bd4620c2d756bc9f801b9d7bf1a85ba46ae8dd`
-- **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-20 08:43:43 UTC** (signed by DigiCert, serial `0xAC53A175A30E33F3C15ECF1B0FA149E7`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-20 08:43 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **Proof Package Generated:** `2026-12-20 08:33:58 UTC`
+- **Manifest (`SHA256SUMS.txt`) SHA-256:** `2ce426ae5554d7cc70a134d95b520cbee225b8c3aa61afb982f05539b9b1dff5`
+- **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-20 08:33:52 UTC** (signed by DigiCert, serial `0xE77FFFC41C9A497A0662C685C2AC5A10`; verified locally with OpenSSL against system CA root bundle)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #980904 at 2026-12-20 08:37:19 UTC** (block hash `000000000000000000020f21b158287581397d0ba4127cf5fe4ad6fc2551620b`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
 |---|---:|---|
+| `SHA256SUMS` | 415 | `ca5f6036cc38985c93071f9d3c7a1be674bbc1669a9e6339dde2dc175af94f77` |
 | `l1_coarse_baum_connes_generalized_bost_conjectures_v1.pdf` | 542,564 | `dae0ff6019f084729a89a8fca55a00d699bd138d635767989705455c733c5bb0` |
-| `l1_coarse_baum_connes_generalized_bost_conjectures_v1_source.zip` | 39,958 | `be79960189dd823ff07fb7015e283fd687fbef9b7f1078c114ec35820d7a9f61` |
 
 ## Cryptographic Proof Files in This Folder
-- **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `3fefd3e600c50d92e8027f2567bd4620c2d756bc9f801b9d7bf1a85ba46ae8dd`) at **`2026-12-20 08:43:43 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **RFC 3161 (`.tsr`):** `l1_coarse_baum_connes_generalized_bost_conjectures_v1.pdf.tsr` certifies `l1_coarse_baum_connes_generalized_bost_conjectures_v1.pdf` (SHA-256 `dae0ff6019f084729a89a8fca55a00d699bd138d635767989705455c733c5bb0`) at **`2026-12-20 08:43:43 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `3fefd3e600c50d92e8027f2567bd4620c2d756bc9f801b9d7bf1a85ba46ae8dd`) — **Pending Bitcoin confirmation — submitted 2026-12-20 08:43 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `l1_coarse_baum_connes_generalized_bost_conjectures_v1.pdf.ots` certifies `l1_coarse_baum_connes_generalized_bost_conjectures_v1.pdf` (SHA-256 `dae0ff6019f084729a89a8fca55a00d699bd138d635767989705455c733c5bb0`) — **Pending Bitcoin confirmation — submitted 2026-12-20 08:43 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `2ce426ae5554d7cc70a134d95b520cbee225b8c3aa61afb982f05539b9b1dff5`) at **`2026-12-20 08:33:52 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
+- **RFC 3161 (`.tsr`):** `l1_coarse_baum_connes_generalized_bost_conjectures_v1.pdf.tsr` certifies `l1_coarse_baum_connes_generalized_bost_conjectures_v1.pdf` (SHA-256 `dae0ff6019f084729a89a8fca55a00d699bd138d635767989705455c733c5bb0`) at **`2026-12-20 08:33:52 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `2ce426ae5554d7cc70a134d95b520cbee225b8c3aa61afb982f05539b9b1dff5`) — **Confirmed in Bitcoin block #980904 at `2026-12-20 08:37:19 UTC`** (block `000000000000000000020f21b158287581397d0ba4127cf5fe4ad6fc2551620b`).
+- **OpenTimestamps (`.ots`):** `l1_coarse_baum_connes_generalized_bost_conjectures_v1.pdf.ots` certifies `l1_coarse_baum_connes_generalized_bost_conjectures_v1.pdf` (SHA-256 `dae0ff6019f084729a89a8fca55a00d699bd138d635767989705455c733c5bb0`) — **Confirmed in Bitcoin block #980904 at `2026-12-20 08:37:19 UTC`** (block `000000000000000000020f21b158287581397d0ba4127cf5fe4ad6fc2551620b`).
 
 ## Public Links & Third-Party Web Archives
-- **Zenodo:** https://doi.org/10.5281/zenodo.25444082
-- **GitHub:** https://github.com/david44hello/paper_l1-coarse-baum-connes-generalized-bost-conjectures/tree/v1
-- **Wayback Machine** (`https://doi.org/10.5281/zenodo.25444082`): `unavailable` (Best-effort ping did not complete within 6s (TimeoutError: The read operation timed out))
-- **Wayback Machine** (`https://github.com/david44hello/paper_l1-coarse-baum-connes-generalized-bost-conjectures/tree/v1`): `unavailable` (Best-effort ping did not complete within 6s (TimeoutError: The read operation timed out))
+- **GitHub:** https://github.com/david44hello/paper_l1-coarse-baum-connes-generalized-bost-conjectures
+- **Wayback Machine** (`https://github.com/david44hello/paper_l1-coarse-baum-connes-generalized-bost-conjectures`): `unavailable` (Best-effort ping did not complete within 6s (TimeoutError: The read operation timed out))
 - **Software Heritage** (`https://github.com/david44hello/paper_l1-coarse-baum-connes-generalized-bost-conjectures`): `accepted` -> https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https%3A%2F%2Fgithub.com%2Fdavid44hello%2Fpaper_l1-coarse-baum-connes-generalized-bost-conjectures (Save request status: accepted)
 
 ## How Anyone Can Independently Verify This Proof
